@@ -7,7 +7,7 @@
     };
 
     nixpkgs-stable = {
-      url = "github:nixos/nixpkgs/nixos-25.11";
+      url = "github:nixos/nixpkgs/nixos-26.05";
     };
 
     home-manager = {
@@ -19,9 +19,11 @@
       url = "github:lwndhrst/custom-nixpkgs";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    ts3-noweb.url = "github:Jokler/ts3client-noweb-nix";
   };
 
-  outputs = { nixpkgs, nixpkgs-stable, home-manager, custom-nixpkgs, ... }:
+  outputs = { nixpkgs, nixpkgs-stable, home-manager, custom-nixpkgs, ts3-noweb, ... }:
     let
       user = "leon";
       system = "x86_64-linux";
@@ -31,6 +33,7 @@
         config.allowUnfree = true;
         overlays = [
           custom-nixpkgs.overlays.default
+          ts3-noweb.overlays.default
 
           (_: _: {
             stable = import nixpkgs-stable {

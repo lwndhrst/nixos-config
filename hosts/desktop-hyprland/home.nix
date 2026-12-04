@@ -53,6 +53,7 @@ in {
       portfolio
       ppsspp-sdl-wayland
       # teamspeak6-client
+      teamspeak3                      # from ts3-noweb flake
       thunderbird
       tor-browser
       vlc
