@@ -39,7 +39,7 @@ in {
       ausweisapp
       azahar
       blender
-      # calibre
+      calibre
       firefox
       fontforge-gtk
       freerdp
@@ -73,7 +73,7 @@ in {
       zip
 
       # dev
-      # godot
+      godot_4_7
       lua-language-server
       nil
       renderdoc
