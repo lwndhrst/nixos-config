@@ -64,7 +64,7 @@ in {
     # ];
 
     firewall = {
-      enable = false;
+      enable = true;
       # allowedTCPPorts = [ 22 ];
       # allowedTCPPortRanges = [
       #   { from = 21; to = 22; }
